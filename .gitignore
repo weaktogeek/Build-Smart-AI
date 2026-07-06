@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BuildSmart AI runtime data (keep directories, ignore contents)
+uploads/*
+!uploads/.gitkeep
+output/*
+!output/.gitkeep

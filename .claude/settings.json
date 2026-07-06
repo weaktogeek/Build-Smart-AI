@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(PYTHONIOENCODING=utf-8 sed -n '1,60p' .venv/Lib/site-packages/google/adk/utils/output_schema_utils.py)",
+      "Bash(git -C /c/kaggleVC/code/Build-Smart-AI status --short)",
+      "Bash(git -C /c/kaggleVC/code/Build-Smart-AI diff README.md)",
+      "Bash(git -C /c/kaggleVC/code/Build-Smart-AI status --short README.md)",
+      "Bash(git -C /c/kaggleVC/code/Build-Smart-AI show HEAD:README.md)",
+      "Bash(xxd)",
+      "Bash(xxd /c/kaggleVC/code/Build-Smart-AI/README.md)",
+      "Bash(git -C /c/kaggleVC/code/Build-Smart-AI diff --stat README.md)",
+      "Bash(.venv/Scripts/python.exe -c ' *)"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+Site Safety Report - Harbor View Apartments, Site 5
+Date: 2026-04-02
+Prepared by: Safety Officer, R. Nguyen
+
+SUMMARY:
+During the morning walkthrough, one subcontractor employee was observed
+working at height on the Level 3 scaffold without a proper harness or
+hard hat. The worker was immediately stopped and re-briefed on PPE
+requirements before being allowed to continue. Separately, the tower
+crane's monthly inspection was due on March 28 and has not yet been
+completed; the crane remains in active use.
+
+SAFETY FINDINGS:
+- PPE violation: subcontractor employee without harness/hard hat on
+  Level 3 scaffold (corrected on site, incident logged).
+- Crane inspection overdue by 5 days; inspection has been scheduled for
+  tomorrow morning before the crane is used for the Level 4 steel lift.
+- Guardrails on the east stairwell landing (Level 2) were found loose and
+  have been re-secured.
+
+SCHEDULE IMPACT:
+The Level 4 steel lift originally planned for today has been postponed
+until the crane inspection is completed and passed, a one-day delay.
+
+COST IMPACT:
+No direct cost impact expected if the inspection passes tomorrow as
+scheduled. A failed inspection would require crane service, which the
+operator estimates at $6,000-$9,000 and up to a week of downtime.
+
+RECOMMENDED FOLLOW-UP:
+Reinforce PPE compliance briefings with all subcontractors this week.
+Escalate the crane inspection scheduling process to avoid future lapses.
